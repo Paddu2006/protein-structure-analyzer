@@ -1,0 +1,37 @@
+PROTEIN STRUCTURE ANALYZER — RESULTS
+Generated: 28-03-2026 09:35:11
+============================================================
+
+Protein     : Insulin
+Length      : 110 amino acids
+Mol Weight  : 11.98 kDa
+Hydrophob.  : 0.193
+Net Charge  : -2.8
+pI          : 6.5
+Alpha Helix : 36.36%
+Beta Sheet  : 16.36%
+Coil        : 22.73%
+------------------------------------------------------------
+
+Protein     : Hemoglobin_A
+Length      : 142 amino acids
+Mol Weight  : 15.26 kDa
+Hydrophob.  : 0.048
+Net Charge  : 3.0
+pI          : 13.0
+Alpha Helix : 32.39%
+Beta Sheet  : 22.54%
+Coil        : 23.24%
+------------------------------------------------------------
+
+Protein     : Lysozyme
+Length      : 130 amino acids
+Mol Weight  : 14.7 kDa
+Hydrophob.  : -0.485
+Net Charge  : 8.1
+pI          : 11.5
+Alpha Helix : 20.77%
+Beta Sheet  : 20.77%
+Coil        : 20.77%
+------------------------------------------------------------
+

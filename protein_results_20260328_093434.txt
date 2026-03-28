@@ -1,0 +1,15 @@
+PROTEIN STRUCTURE ANALYZER — RESULTS
+Generated: 28-03-2026 09:34:34
+============================================================
+
+Protein     : 1HHO
+Length      : 141 amino acids
+Mol Weight  : 15.13 kDa
+Hydrophob.  : 0.035
+Net Charge  : 3.0
+pI          : 13.0
+Alpha Helix : 31.91%
+Beta Sheet  : 22.7%
+Coil        : 23.4%
+------------------------------------------------------------
+
